@@ -5,4 +5,4 @@
 ![img](img/iterm-zsh-drill-color.png)
 
 ## iTerm + Zsh + colorized manpages
-![img](img/img/iterm-zsh-manpages-with-color.png)
+![img](img/iterm-zsh-manpages-with-color.png)
