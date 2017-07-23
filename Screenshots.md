@@ -6,3 +6,6 @@
 
 ## iTerm + Zsh + colorized manpages
 ![img](img/iterm-zsh-manpages-with-color.png)
+
+## iTerm + VIM + Zsh + colorized manpages
+![img](img/iterm-vim-manpage-dig-color.png)
